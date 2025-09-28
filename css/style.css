@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7e5e5;
+}
+
+.product-container {
+  display: flex;          
+  gap: 20px;              
+  flex-wrap: wrap;        
+  padding: 20px;
+  width:fit-content;
+  margin: 0 auto;
+}
+
+.product {
+  width: 180px;
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+
+}
+
+.product img {
+  width: 120px;
+  height: 150px;
+ 
+}
+
+.discount {
+  background: #fff;
+  color: #de0808;
+  
+
+}
+
+.price {
+
+  font-size: 16px;
+  color: black;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  gap:20 px;
+  font-size: 16px;
+
+}
+
+.stock {
+  color: green;
+  font-size: 14px;
+}
